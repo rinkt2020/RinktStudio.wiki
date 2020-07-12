@@ -1,8 +1,6 @@
-Welcome to the RoboxTeamStudio wiki!
+![Roboxteam Header](https://raw.githubusercontent.com/roboxteam/RoboxTeamStudio/master/docs/assets/header.png)
 
-We are in the process of adding documentation and tutorials as soon as possible, so stay tuned!
+# Roboxteam, a Robotic Process Automation software
 
-For now, you can check out this [Tutorial introduction](https://www.youtube.com/watch?v=f11ngomI-QM) on Youtube.
-
-Best!
-Roboxteam
+## [Tutorials](https://github.com/roboxteam/RoboxTeamStudio/wiki/Tutorials)
+Check our tutorials and learn how to use Roboxteam Studio!
