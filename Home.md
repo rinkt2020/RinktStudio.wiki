@@ -2,7 +2,7 @@
 
 # Rinkt Studio Wiki
 
-## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Documentation)
+## [Documentation](https://github.com/rinkt2020/RinktStudio/wiki/Documentation)
 Rinkt Studio documentation
 
 ## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Presentations)
