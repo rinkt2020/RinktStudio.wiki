@@ -1,6 +1,6 @@
 ![RinktStudio Header](https://raw.githubusercontent.com/roboxteam/RoboxTeamStudio/master/docs/assets/header.png)
 
-# Rinkt Studio, a Robotic Process Automation software
+# Rinkt Studio Wiki
 
 ## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Presentations)
 Check our Presentations to explore use case scenarios!
