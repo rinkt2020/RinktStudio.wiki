@@ -2,8 +2,8 @@
 
 # Rinkt Studio, a Robotic Process Automation software
 
-## [Presentations](https://github.com/roboxteam/RoboxTeamStudio/wiki/Presentations)
+## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Presentations)
 Check our Presentations to explore use case scenarios!
 
-## [Tutorials](https://github.com/roboxteam/RoboxTeamStudio/wiki/Tutorials)
+## [Tutorials](https://github.com/rinkt2020/RinktStudio/wiki/Tutorials)
 Check our tutorials and learn how to use Rinkt Studio!
