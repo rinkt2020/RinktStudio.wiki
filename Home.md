@@ -2,8 +2,11 @@
 
 # Rinkt Studio Wiki
 
+## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Documentation)
+Rinkt Studio documentation
+
 ## [Presentations](https://github.com/rinkt2020/RinktStudio/wiki/Presentations)
-Check our presentations to explore use case scenarios!
+Presentations and use case scenarios
 
 ## [Tutorials](https://github.com/rinkt2020/RinktStudio/wiki/Tutorials)
-Check our tutorials and learn how to use Rinkt Studio!
+Guides and tutorials
