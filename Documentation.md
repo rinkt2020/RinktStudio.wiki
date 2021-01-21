@@ -1,1 +1,1 @@
-[Activities Reference](https://github.com/rinkt2020/RinktStudio/wiki/Activities-Reference)
+Comming soon!
